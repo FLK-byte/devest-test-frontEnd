@@ -42,7 +42,7 @@ export const LoginFragment = () => {
                     password: values.password,
                 })
                 localStorage.setItem("auth_token", data.token);
-                localStorage.setItem("user_data", data.user);
+                localStorage.setItem("user_data", JSON.stringify(data.user));
                 
                 if(data.token) navigate("/projects");
             }finally {
