@@ -10,7 +10,6 @@ export const LoginFragment = () => {
     const navigate = useNavigate();
     const [isLoading, setIsLoading] = useState(false);
 
-    // Schema de validação com Zod
     const loginSchema = z.object({
         email: z
             .string()
